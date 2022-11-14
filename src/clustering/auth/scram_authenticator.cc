@@ -171,7 +171,7 @@ std::string scram_authenticator_t::next_message(FDBDatabase *fdb, const signal_t
             case state_t::ERROR:
                 throw authentication_error_t(
                         authentication_error_t::other_error,
-                        "A previous error occured, no more messages expected.");
+                        "A previous error occurred, no more messages expected.");
             case state_t::AUTHENTICATED:
                 throw authentication_error_t(
                         authentication_error_t::other_error,
