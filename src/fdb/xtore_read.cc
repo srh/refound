@@ -566,7 +566,7 @@ void acquire_fdb_sindex_for_read(
                          sindex_name.c_str(),
                          rget_table_name.c_str());
         throw ql::exc_t(
-            ql::base_exc_t::OP_FAILED, msg, ql::backtrace_id_t::empty());
+            ql::base_exc_t::OP_FAILED, std::move(msg), ql::backtrace_id_t::empty());
     }
 
     *sindex_info_out = rfdb::sindex_config_to_disk_info(sindexes_it->second.config);
