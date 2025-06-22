@@ -140,5 +140,5 @@ private:
     const namespace_id_t m_table_id;
 };
 
-#endif /* RDB_PROTOCOL_ARTIFICIAL_TABLE_BACKEND_HPP_ */
+#endif // RDB_PROTOCOL_ARTIFICIAL_TABLE_BACKEND_HPP_
 

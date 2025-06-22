@@ -8,4 +8,4 @@ enum class continue_bool_t { CONTINUE = 0, ABORT = 1 };
 
 enum class is_stamp_read_t { NO, YES };
 
-#endif /* BTREE_TYPES_HPP_ */
+#endif // BTREE_TYPES_HPP_

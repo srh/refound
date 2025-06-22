@@ -62,4 +62,4 @@ inline void wait_any(const signal_t *arg1, const signal_t *arg2, const signal_t 
     waiter.wait();
 }
 
-#endif /* CONCURRENCY_WAIT_ANY_HPP_ */
+#endif // CONCURRENCY_WAIT_ANY_HPP_

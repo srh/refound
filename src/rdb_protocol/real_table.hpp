@@ -131,5 +131,5 @@ private:
     const counted<const rc_wrapper<table_config_t>> table_config;
 };
 
-#endif /* RDB_PROTOCOL_REAL_TABLE_HPP_ */
+#endif // RDB_PROTOCOL_REAL_TABLE_HPP_
 

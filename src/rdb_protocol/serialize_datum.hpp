@@ -106,4 +106,4 @@ datum_t parse_table_value(const char *value, size_t data_length);
 // that would be appropriate for the bits in the pair offsets array, which is a
 // relatively scarce resource.
 
-#endif /* RDB_PROTOCOL_SERIALIZE_DATUM_HPP_ */
+#endif // RDB_PROTOCOL_SERIALIZE_DATUM_HPP_

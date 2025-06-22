@@ -33,4 +33,4 @@ inline ql::datum_t datum_deserialize_from_uint8(const uint8_t *buf, size_t count
 }
 
 
-#endif /* RDB_PROTOCOL_SERIALIZE_DATUM_ONTO_BLOB_HPP_ */
+#endif // RDB_PROTOCOL_SERIALIZE_DATUM_ONTO_BLOB_HPP_

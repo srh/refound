@@ -71,4 +71,4 @@ std::vector<char> read_file(const char *filepath);
 void delete_file(const char *filepath);
 }
 
-#endif /* ARCH_IO_IO_UTILS_HPP_ */
+#endif // ARCH_IO_IO_UTILS_HPP_

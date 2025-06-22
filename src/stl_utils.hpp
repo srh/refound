@@ -60,4 +60,4 @@ std::string string_join(const std::set<std::string> &container, const std::strin
 
 #include "stl_utils.tcc"
 
-#endif /* STL_UTILS_HPP_ */
+#endif // STL_UTILS_HPP_

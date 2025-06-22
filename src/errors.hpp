@@ -281,4 +281,4 @@ vestigial. */
 
 #define STATS_REQUEST_IN_FDB 0
 
-#endif /* ERRORS_HPP_ */
+#endif // ERRORS_HPP_

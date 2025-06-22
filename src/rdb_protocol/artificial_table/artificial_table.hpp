@@ -105,5 +105,6 @@ private:
     const std::string m_primary_key_name;
     DISABLE_COPYING(artificial_table_fdb_t);
 };
-#endif /* RDB_PROTOCOL_ARTIFICIAL_TABLE_ARTIFICIAL_TABLE_HPP_ */
+
+#endif // RDB_PROTOCOL_ARTIFICIAL_TABLE_ARTIFICIAL_TABLE_HPP_
 

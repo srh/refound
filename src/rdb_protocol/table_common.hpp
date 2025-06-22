@@ -69,5 +69,5 @@ ql::datum_t resolve_insert_conflict(
         conflict_behavior_t conflict_behavior,
         optional<ql::deterministic_func> conflict_func);
 
-#endif /* RDB_PROTOCOL_TABLE_COMMON_HPP_ */
+#endif // RDB_PROTOCOL_TABLE_COMMON_HPP_
 

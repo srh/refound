@@ -116,4 +116,4 @@ enum class emergency_repair_mode_t { DEBUG_RECOMMIT,
                                      UNSAFE_ROLLBACK,
                                      UNSAFE_ROLLBACK_OR_ERASE };
 
-#endif /* PROTOCOL_API_HPP_ */
+#endif // PROTOCOL_API_HPP_
